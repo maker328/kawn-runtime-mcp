@@ -1,0 +1,12 @@
+# Add this section to ~/.codex/config.toml (or your project's .codex/config.toml).
+# No secrets are stored here: kawn_mcp_bridge.py reads the per-process Bearer token
+# automatically from <YOUR_UE_PROJECT>/Saved/kawn-mcp-<pid>.json.
+
+[mcp_servers.kawn_runtime_mcp]
+command = "python"
+args = [
+  "-B",
+  "<PATH_TO_KAWN_RUNTIME_MCP>/python/kawn_mcp_bridge.py",
+  "--saved-dir",
+  "<PATH_TO_YOUR_UE_PROJECT>/Saved"
+]

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kawn-runtime-mcp": {
+      "command": "python",
+      "args": [
+        "-B",
+        "<PATH_TO_KAWN_RUNTIME_MCP>/python/kawn_mcp_bridge.py",
+        "--saved-dir",
+        "<PATH_TO_YOUR_UE_PROJECT>/Saved"
+      ]
+    }
+  }
+}

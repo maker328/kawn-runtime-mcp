@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "KAWN Runtime MCP",
+	"Description": "Standalone runtime Model Context Protocol (MCP) JSON-RPC 2.0 server for Unreal Engine 5.9 games. Enables live world inspection, actor and lighting manipulation, telemetry, async jobs, and custom C++ tool registration inside running game instances with zero Editor dependencies.",
+	"Category": "Networking",
+	"CreatedBy": "KAWN",
+	"CreatedByURL": "https://playkawn.com",
+	"DocsURL": "https://playkawn.com",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "KAWNRuntimeMCP",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
